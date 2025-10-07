@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chess</title>
+    <style>
+      .frame {
+        margin: 10px;
+        width: 600px;
+        height: 600px;
+        border: 5px solid black;
+        box-shadow: 0px 0px 44px 40px rgb(41, 63, 80);
+        background-color: rgb(161, 161, 161);
+      }
+      .frame div {
+        display: flex;
+        flex-direction: column;
+      }
+      .black {
+        width: 75px;
+        height: 75px;
+        background-color: black;
+      }
+      .white {
+        width: 75px;
+        height: 75px;
+        background-color: rgb(255, 255, 255);
+        float: left;
+      }
+      .row {
+        width: 75px;
+        height: 600px;
+        background-color: blue;
+        float: left;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="frame">
+      <div class="row">
+        <div class="black">
+          <img src="chess img/ele.png" width="75px" height="75px" />
+        </div>
+        <div class="white">
+          <img src="chess img/pond b.jpg" width="83px" height="75px" />
+        </div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black">
+          <img src="chess img/pond bw.jpg" width="75px" height="75px" />
+        </div>
+        <div class="white">
+          <img src="chess img/chess8.jpg" width="75px" height="75px" />
+        </div>
+      </div>
+      <div class="row">
+        <div class="white">
+          <img src="chess img/chess3.jpg" width="75px" height="75px" />
+        </div>
+        <div class="black">
+          <img
+            src="chess img/black pond with bbg.jpg"
+            width="75px"
+            height="75px"
+          />
+        </div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white">
+          <img
+            src="chess img/chess13.jpg"
+            width="40px"
+            height="75px"
+            style="margin-left: 15px"
+          />
+        </div>
+        <div class="black">
+          <img src="chess img/bishop w.jpg" width="75px" height="75px" />
+        </div>
+      </div>
+      <div class="row">
+        <div class="black">
+          <img src="chess img/hourse b.jpg" width="75px" height="75px" />
+        </div>
+        <div class="white">
+          <img src="chess img/pond b.jpg" width="75px" height="75px" />
+        </div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black">
+          <img src="chess img/pond bw.jpg" width="75px" height="75px" />
+        </div>
+        <div class="white">
+          <img src="chess img/chess11.jpg" width="75px" height="75px" />
+        </div>
+      </div>
+      <div class="row">
+        <div class="white">
+          <img src="chess img/king.jpg" width="75px" height="75px" />
+        </div>
+        <div class="black">
+          <img
+            src="chess img/black pond with bbg.jpg"
+            width="75px"
+            height="75px"
+          />
+        </div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white">
+          <img
+            src="chess img/chess13.jpg"
+            width="40px"
+            height="75px"
+            style="margin-left: 15px"
+          />
+        </div>
+        <div class="black">
+          <img src="chess img/chess7.jpg" width="75px" height="75px" />
+        </div>
+      </div>
+      <div class="row">
+        <div class="black">
+          <img src="chess img/queen.jpg" width="75px" height="75px" />
+        </div>
+        <div class="white">
+          <img src="chess img/pond b.jpg" width="75px" height="75px" />
+        </div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black">
+          <img src="chess img/pond bw.jpg" width="75px" height="75px" />
+        </div>
+        <div class="white">
+          <img src="chess img/queen w.jpg" width="50px" height="75px" />
+        </div>
+      </div>
+      <div class="row">
+        <div class="white">
+          <img src="chess img/black house png.png" width="75px" height="75px" />
+        </div>
+        <div class="black">
+          <img
+            src="chess img/black pond with bbg.jpg"
+            width="75px"
+            height="75px"
+          />
+        </div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white">
+          <img
+            src="chess img/chess13.jpg"
+            width="40px"
+            height="75px"
+            style="margin-left: 15px"
+          />
+        </div>
+        <div class="black">
+          <img src="chess img/hourse wb.jpg" width="75px" height="75px" />
+        </div>
+      </div>
+      <div class="row">
+        <div class="black">
+          <img src="chess img/bishop b.jpg" width="75px" height="75px" />
+        </div>
+        <div class="white">
+          <img src="chess img/pond b.jpg" width="75px" height="75px" />
+        </div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black">
+          <img src="chess img/pond bw.jpg" width="75px" height="75px" />
+        </div>
+        <div class="white">
+          <img src="chess img/chess10.jpg" width="75px" height="75px" />
+        </div>
+      </div>
+      <div class="row">
+        <div class="white">
+          <img src="chess img/chess5.jpg" width="75px" height="75px" />
+        </div>
+        <div class="black">
+          <img
+            src="chess img/black pond with bbg.jpg"
+            width="75px"
+            height="75px"
+          />
+        </div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white"></div>
+        <div class="black"></div>
+        <div class="white">
+          <img
+            src="chess img/chess13.jpg"
+            width="40px"
+            height="75px"
+            style="margin-left: 15px"
+          />
+        </div>
+        <div class="black">
+          <img src="chess img/ele.png" width="75px" height="75px" />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
